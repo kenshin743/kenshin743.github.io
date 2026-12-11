@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Betonio — calcul de béton</title>
+<meta name="description" content="Betonio calcule le béton à couler : volume, dosage ciment, sable, gravier et eau, nombre de sacs. Dalle, semelle, poteaux, plots ronds, export PDF. Sans abonnement, sans publicité, hors ligne.">
+<style>
+:root{--bg:#f4f6f9;--sheet:#ffffff;--ink:#1c2b3a;--muted:#5a6b7d;--accent:#14406b;--accent2:#1d5590;--amber:#c07c10;--amber2:#f0a93b;--line:#d8dfe8;--grid:#14406b14}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0b1420;--sheet:#102a44;--ink:#e8eef5;--muted:#9fb0c2;--accent:#7fa8d0;--accent2:#9cc0e4;--amber:#f0a93b;--amber2:#f0a93b;--line:#24364c;--grid:#7fa8d01a}}
+:root[data-theme="dark"]{--bg:#0b1420;--sheet:#102a44;--ink:#e8eef5;--muted:#9fb0c2;--accent:#7fa8d0;--accent2:#9cc0e4;--amber:#f0a93b;--amber2:#f0a93b;--line:#24364c;--grid:#7fa8d01a}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",-apple-system,"Segoe UI",sans-serif;margin:0;padding:0 16px}
+main{max-width:860px;margin:0 auto;padding:56px 0 64px}
+header{text-align:center;margin-bottom:40px}
+h1{font-size:2.4rem;letter-spacing:.02em;color:var(--accent);margin:0}
+.tag{color:var(--muted);font-size:1.1rem;margin:8px 0 0}
+.hero{background:var(--sheet);border:1px solid var(--line);border-radius:16px;padding:8px;margin:32px 0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+.hero svg{display:block;width:100%;height:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:32px 0}
+.card{background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.card h3{margin:0 0 6px;font-size:1rem;color:var(--accent2)}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 12px;margin:3px;color:var(--muted);font-size:.85rem}
+.langs{text-align:center;margin:24px 0}
+footer{color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);margin-top:48px;padding-top:20px;text-align:center}
+a{color:var(--amber)}
+.stores{text-align:center;color:var(--muted);margin:8px 0 0;font-size:.95rem}
+.stores a{font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Betonio</h1>
+<p class="tag">Combien de béton, combien de sacs. Volume à couler, dosage ciment, sable, gravier et eau, avant le départ chez le marchand de matériaux.</p>
+<p class="stores">Sans abonnement, sans publicité, hors ligne.</p>
+<!-- Liens des stores. APPLE_ID_A_POSER : remplacer par l'identifiant App Store de Betonio dès que l'app est créée sur App Store Connect. -->
+<p class="stores"><a href="https://play.google.com/store/apps/details?id=com.weekom.betonio">Google Play</a></p>
+</header>
+
+<div class="hero" aria-label="Dalle de 400 par 300 cm vue de dessus et en coupe, épaisseur 12 cm, avec ses cotes">
+<svg viewBox="0 0 800 400" role="img">
+  <rect x="190" y="40" width="360" height="270" fill="#ffffff" fill-opacity=".14" stroke="#e8eef5" stroke-width="2.5"/>
+  <rect x="190" y="350" width="360" height="16" fill="#ffffff" fill-opacity=".14" stroke="#e8eef5" stroke-width="2.5"/>
+  <line x1="120" y1="366" x2="680" y2="366" stroke="#7fa8d0" stroke-width="1.2"/>
+  <g stroke="#f0a93b" stroke-width="1.6" fill="none">
+    <line x1="190" y1="326" x2="550" y2="326"/><line x1="190" y1="320" x2="190" y2="332"/><line x1="550" y1="320" x2="550" y2="332"/>
+    <line x1="165" y1="40" x2="165" y2="310"/><line x1="159" y1="40" x2="171" y2="40"/><line x1="159" y1="310" x2="171" y2="310"/>
+    <line x1="570" y1="350" x2="570" y2="366"/><line x1="564" y1="350" x2="576" y2="350"/><line x1="564" y1="366" x2="576" y2="366"/>
+  </g>
+  <g font-family="IBM Plex Sans,-apple-system,sans-serif" font-size="15" fill="#7fa8d0">
+    <text x="370" y="344" text-anchor="middle">400 cm</text>
+    <text x="150" y="180" text-anchor="middle" transform="rotate(-90 150 180)">300 cm</text>
+    <text x="584" y="363" fill="#f0a93b">12 cm</text>
+  </g>
+  <g font-family="IBM Plex Sans,-apple-system,sans-serif" fill="#7fa8d0">
+    <text x="600" y="90" font-size="30" font-weight="700" fill="#f0a93b">1,51 m³</text>
+    <text x="600" y="130" font-size="16">16 sacs de ciment</text>
+    <text x="600" y="156" font-size="16">1,13 t de sable</text>
+    <text x="600" y="182" font-size="16">1,74 t de gravier</text>
+    <text x="600" y="208" font-size="16">265 L d'eau</text>
+  </g>
+</svg>
+</div>
+
+<div class="grid">
+<div class="card"><h3>Le volume à couler</h3><p>Longueur, largeur, épaisseur : Betonio donne le volume en m³ et en litres (ou en yards cubes), avec une marge de pertes de 0 à 15&nbsp;%, et dessine l'ouvrage coté.</p></div>
+<div class="card"><h3>Le dosage, sac par sac</h3><p>Béton dosé sur place : sacs de ciment, sable, gravier et eau pour tout l'ouvrage, à 250, 300 ou 350&nbsp;kg de ciment par m³. Et pour un sac de ciment, le nombre de seaux de sable et de gravier.</p></div>
+<div class="card"><h3>Ou des sacs prêts à l'emploi</h3><p>Le nombre de sacs de 25, 30 ou 35&nbsp;kg, ou de 40, 60 ou 80&nbsp;lb si vous travaillez en pouces.</p></div>
+<div class="card"><h3>Dalle, semelle, poteaux, plots</h3><p>Le calcul de la dalle est complet dès l'installation. Betonio Pro, en achat unique, ajoute les semelles, les poteaux, les plots ronds et l'export PDF. Betonio calcule des quantités&nbsp;: il ne dimensionne ni les ouvrages porteurs ni le ferraillage.</p></div>
+</div>
+
+<div class="langs">
+<span class="badge">Français</span><span class="badge">English</span><span class="badge">Deutsch</span><span class="badge">Español</span><span class="badge">Italiano</span><span class="badge">Português</span><span class="badge">Nederlands</span><span class="badge">日本語</span><span class="badge">한국어</span><span class="badge">Bahasa Indonesia</span><span class="badge">Svenska</span><span class="badge">Norsk</span><span class="badge">Dansk</span><span class="badge">Suomi</span><span class="badge">Polski</span><span class="badge">Čeština</span><span class="badge">Magyar</span><span class="badge">Română</span><span class="badge">Türkçe</span><span class="badge">Українська</span><span class="badge">العربية</span><span class="badge">עברית</span>
+</div>
+
+<footer>
+<p><a href="confidentialite.html">Règles de confidentialité</a> · <a href="privacy.html">Privacy policy</a> · <a href="mailto:rouassif74@gmail.com">Contact</a></p>
+<p>© 2026 Weekom — Betonio</p>
+</footer>
+</main>
+</body>
+</html>
